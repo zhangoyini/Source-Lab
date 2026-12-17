@@ -27,3 +27,7 @@ Try **Step** on the first tape. Switch from 0011 to 001 and predict where the ma
 
 The interactive examples run locally in JavaScript. Links in the workbook point to the original papers and specific Python or C++ revisions on GitHub. Those links require internet access.
 
+
+## Publishing
+
+Edit index.html on main. The Publish Source Lab workflow copies the static app to gh-pages and requests a Pages build. Use the Actions tab to track both runs. The live course is served from the gh-pages branch. Never commit private pairing codes, notes or server keys.
